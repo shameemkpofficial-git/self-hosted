@@ -411,6 +411,12 @@ SENTRY_FEATURES.update(
         # User Feedback related flags
         + (
             "organizations:user-feedback-ui",
+            "organizations:user-feedback-ingest",
+            "organizations:issue-platform",
+            "organizations:feedback-ingest",
+            "organizations:feedback-post-process-group",
+            "organizations:feedback-visible",
+            "organizations:user-feedback-replay-clip",
         )
         # Profiling related flags
         + (
